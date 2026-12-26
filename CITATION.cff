@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Transfer-matrix calculator for 1D multilayers"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Wu"
+        given-names: "P."
+    title: "Design of Sharp Transmission Filters Using Band-Edge Resonances in One-Dimensional Photonic Crystal Hetero-structures"
+    journal: "Applied Physics B"
+    volume: 96
+    start: "709"
+    year: 2009
+    doi: "10.1007/s00340-009-3662-1"
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Wu"
+        given-names: "P."
+    title: "Geometrically Distributed One-Dimensional Photonic Crystals for Light-Reflection in All Angles"
+    journal: "Opt. Exp."
+    volume: 17
+    start: "11550"
+    year: 2009
+    doi: "10.1364/OE.17.011550"
